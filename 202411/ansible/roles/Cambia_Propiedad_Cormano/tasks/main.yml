@@ -1,0 +1,13 @@
+---
+# tasks file for Cambia_Propiedad_Cormano
+
+
+
+ - name: "Cambio permisos de las carpetas Alumno y Profesor"
+   become: yes
+   ansible.builtin.file:
+     path: "/UTN/{{ item.USUARIO }}"
+     state: directory
+     owner: "{{ item.USUARIO }}"
+     group: "{{ item.GROUPS }}"
+   with_items: "{{ LIST_USUARIOS}}"

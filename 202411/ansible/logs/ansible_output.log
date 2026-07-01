@@ -1,0 +1,493 @@
+2026-06-30 23:48:09,812 p=3103 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-06-30 23:48:10,878 p=3103 u=SC n=ansible | [WARNING]: While constructing a mapping from /home/SC/UTN-FRA_SO_Examenes/202411/ansible/playbook.yml, line 2,
+column 3, found a duplicate dict key (tasks). Using last defined value only.
+
+2026-06-30 23:48:11,452 p=3103 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-06-30 23:48:11,637 p=3103 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-06-30 23:48:12,080 p=3103 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-06-30 23:48:17,196 p=3103 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-06-30 23:48:17,197 p=3103 u=SC n=ansible | ok: [localhost]
+2026-06-30 23:48:17,203 p=3103 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-06-30 23:48:17,205 p=3103 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-30 23:48:17,207 p=3103 u=SC n=ansible | localhost                  : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-30 23:50:39,803 p=3222 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-06-30 23:50:40,355 p=3222 u=SC n=ansible | [WARNING]: While constructing a mapping from /home/SC/UTN-FRA_SO_Examenes/202411/ansible/playbook.yml, line 2,
+column 3, found a duplicate dict key (tasks). Using last defined value only.
+
+2026-06-30 23:50:40,587 p=3222 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-06-30 23:50:40,632 p=3222 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-06-30 23:50:40,925 p=3222 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-06-30 23:50:45,739 p=3222 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-06-30 23:50:45,740 p=3222 u=SC n=ansible | ok: [localhost]
+2026-06-30 23:50:45,823 p=3222 u=SC n=ansible | TASK [Agregar a Sudoers] ***************************************************************************************
+2026-06-30 23:50:45,899 p=3222 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Se agrega al grupo Gprofesores para que pueda ejecutar sudo sin clave"
+}
+2026-06-30 23:50:45,946 p=3222 u=SC n=ansible | TASK [include_role : Sudoers_Cormano] **************************************************************************
+2026-06-30 23:50:46,066 p=3222 u=SC n=ansible | included: Sudoers_Cormano for localhost
+2026-06-30 23:50:46,133 p=3222 u=SC n=ansible | TASK [Otra tarea] **********************************************************************************************
+2026-06-30 23:50:46,214 p=3222 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-30 23:50:46,223 p=3222 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-06-30 23:50:46,228 p=3222 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-30 23:50:46,231 p=3222 u=SC n=ansible | localhost                  : ok=4    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-30 23:58:35,822 p=3397 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-06-30 23:58:36,390 p=3397 u=SC n=ansible | [WARNING]: While constructing a mapping from /home/SC/UTN-FRA_SO_Examenes/202411/ansible/playbook.yml, line 2,
+column 3, found a duplicate dict key (tasks). Using last defined value only.
+
+2026-06-30 23:58:36,628 p=3397 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-06-30 23:58:36,675 p=3397 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-06-30 23:58:36,976 p=3397 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-06-30 23:58:41,874 p=3397 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-06-30 23:58:41,875 p=3397 u=SC n=ansible | ok: [localhost]
+2026-06-30 23:58:41,924 p=3397 u=SC n=ansible | TASK [Agregar a Sudoers] ***************************************************************************************
+2026-06-30 23:58:42,008 p=3397 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Se agrega al grupo Gprofesores para que pueda ejecutar sudo sin clave"
+}
+2026-06-30 23:58:42,055 p=3397 u=SC n=ansible | TASK [include_role : Sudoers_Cormano] **************************************************************************
+2026-06-30 23:58:42,193 p=3397 u=SC n=ansible | included: Sudoers_Cormano for localhost
+2026-06-30 23:58:42,263 p=3397 u=SC n=ansible | TASK [Otra tarea] **********************************************************************************************
+2026-06-30 23:58:42,359 p=3397 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-30 23:58:42,366 p=3397 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-06-30 23:58:42,367 p=3397 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-30 23:58:42,368 p=3397 u=SC n=ansible | localhost                  : ok=4    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:00:24,923 p=3573 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 00:00:25,871 p=3573 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 00:00:25,920 p=3573 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 00:00:26,213 p=3573 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 00:00:31,089 p=3573 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 00:00:31,090 p=3573 u=SC n=ansible | ok: [localhost]
+2026-07-01 00:00:31,141 p=3573 u=SC n=ansible | TASK [2PRecuperatorio : Rol: 2PRecuperatorio] ******************************************************************
+2026-07-01 00:00:31,230 p=3573 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2026-07-01 00:00:31,310 p=3573 u=SC n=ansible | TASK [2PRecuperatorio : Obtener hash del usuario local] ********************************************************
+2026-07-01 00:00:33,224 p=3573 u=SC n=ansible | changed: [localhost]
+2026-07-01 00:00:33,272 p=3573 u=SC n=ansible | TASK [2PRecuperatorio : Creacion Grupos] ***********************************************************************
+2026-07-01 00:00:35,216 p=3573 u=SC n=ansible | changed: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 00:00:36,384 p=3573 u=SC n=ansible | changed: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 00:00:36,438 p=3573 u=SC n=ansible | TASK [2PRecuperatorio : Alta Usuarios con clave del usuario local] *********************************************
+2026-07-01 00:00:38,748 p=3573 u=SC n=ansible | failed: [localhost] (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'}) => {"ansible_loop_var": "item", "changed": false, "item": {"GROUPS": "GAlumnos", "USUARIO": "Alumno"}, "msg": "Group Alumno does not exist"}
+2026-07-01 00:00:40,040 p=3573 u=SC n=ansible | failed: [localhost] (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'}) => {"ansible_loop_var": "item", "changed": false, "item": {"GROUPS": "GProfesores", "USUARIO": "Profesor"}, "msg": "Group Profesor does not exist"}
+2026-07-01 00:00:40,060 p=3573 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 00:00:40,062 p=3573 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:00:40,064 p=3573 u=SC n=ansible | localhost                  : ok=4    changed=2    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:07:31,460 p=3900 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 00:07:32,359 p=3900 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 00:07:32,408 p=3900 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 00:07:32,716 p=3900 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 00:07:37,447 p=3900 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 00:07:37,454 p=3900 u=SC n=ansible | ok: [localhost]
+2026-07-01 00:07:37,500 p=3900 u=SC n=ansible | TASK [2PRecuperatorio : Rol: 2PRecuperatorio] ******************************************************************
+2026-07-01 00:07:37,579 p=3900 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2026-07-01 00:07:37,638 p=3900 u=SC n=ansible | TASK [2PRecuperatorio : Obtener hash del usuario local] ********************************************************
+2026-07-01 00:07:39,500 p=3900 u=SC n=ansible | changed: [localhost]
+2026-07-01 00:07:39,545 p=3900 u=SC n=ansible | TASK [2PRecuperatorio : Creacion Grupos] ***********************************************************************
+2026-07-01 00:07:41,367 p=3900 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 00:07:42,485 p=3900 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 00:07:42,536 p=3900 u=SC n=ansible | TASK [2PRecuperatorio : Alta Usuarios con clave del usuario local] *********************************************
+2026-07-01 00:07:44,892 p=3900 u=SC n=ansible | [WARNING]: 'append' is set, but no 'groups' are specified. Use 'groups' for appending new groups.This will
+change to an error in Ansible 2.14.
+
+2026-07-01 00:07:44,895 p=3900 u=SC n=ansible | failed: [localhost] (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'}) => {"ansible_loop_var": "item", "changed": false, "item": {"GROUPS": "GAlumnos", "USUARIO": "Alumno"}, "msg": "useradd: invalid user name ' Alumno'\n", "name": " Alumno", "rc": 3}
+2026-07-01 00:07:46,219 p=3900 u=SC n=ansible | failed: [localhost] (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'}) => {"ansible_loop_var": "item", "changed": false, "item": {"GROUPS": "GProfesores", "USUARIO": "Profesor"}, "msg": "useradd: invalid user name ' Profesor'\n", "name": " Profesor", "rc": 3}
+2026-07-01 00:07:46,231 p=3900 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 00:07:46,232 p=3900 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:07:46,234 p=3900 u=SC n=ansible | localhost                  : ok=4    changed=1    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:15:28,497 p=4179 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 00:15:29,369 p=4179 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 00:15:29,419 p=4179 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 00:15:29,750 p=4179 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 00:15:34,521 p=4179 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 00:15:34,522 p=4179 u=SC n=ansible | ok: [localhost]
+2026-07-01 00:15:34,570 p=4179 u=SC n=ansible | TASK [2PRecuperatorio : Rol: 2PRecuperatorio] ******************************************************************
+2026-07-01 00:15:34,657 p=4179 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2026-07-01 00:15:34,706 p=4179 u=SC n=ansible | TASK [2PRecuperatorio : Obtener hash del usuario local] ********************************************************
+2026-07-01 00:15:36,535 p=4179 u=SC n=ansible | changed: [localhost]
+2026-07-01 00:15:36,582 p=4179 u=SC n=ansible | TASK [2PRecuperatorio : Creacion Grupos] ***********************************************************************
+2026-07-01 00:15:38,417 p=4179 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 00:15:39,489 p=4179 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 00:15:39,545 p=4179 u=SC n=ansible | TASK [2PRecuperatorio : Alta Usuarios con clave del usuario local] *********************************************
+2026-07-01 00:15:41,900 p=4179 u=SC n=ansible | changed: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 00:15:43,206 p=4179 u=SC n=ansible | changed: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 00:15:43,213 p=4179 u=SC n=ansible | [WARNING]: 'append' is set, but no 'groups' are specified. Use 'groups' for appending new groups.This will
+change to an error in Ansible 2.14.
+
+2026-07-01 00:15:43,268 p=4179 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 00:15:43,270 p=4179 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:15:43,271 p=4179 u=SC n=ansible | localhost                  : ok=5    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:22:11,298 p=4473 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 00:22:12,191 p=4473 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 00:22:12,241 p=4473 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 00:22:12,551 p=4473 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 00:22:17,364 p=4473 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 00:22:17,365 p=4473 u=SC n=ansible | ok: [localhost]
+2026-07-01 00:22:17,419 p=4473 u=SC n=ansible | TASK [2PRecuperatorio : Rol: 2PRecuperatorio] ******************************************************************
+2026-07-01 00:22:17,498 p=4473 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2026-07-01 00:22:17,557 p=4473 u=SC n=ansible | TASK [2PRecuperatorio : Obtener hash del usuario local] ********************************************************
+2026-07-01 00:22:19,370 p=4473 u=SC n=ansible | changed: [localhost]
+2026-07-01 00:22:19,413 p=4473 u=SC n=ansible | TASK [2PRecuperatorio : Creacion Grupos] ***********************************************************************
+2026-07-01 00:22:21,252 p=4473 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 00:22:22,278 p=4473 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 00:22:22,327 p=4473 u=SC n=ansible | TASK [2PRecuperatorio : Alta Usuarios con clave del usuario local] *********************************************
+2026-07-01 00:22:24,690 p=4473 u=SC n=ansible | changed: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 00:22:26,123 p=4473 u=SC n=ansible | changed: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 00:22:26,130 p=4473 u=SC n=ansible | [WARNING]: 'append' is set, but no 'groups' are specified. Use 'groups' for appending new groups.This will
+change to an error in Ansible 2.14.
+
+2026-07-01 00:22:26,188 p=4473 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 00:22:26,192 p=4473 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:22:26,197 p=4473 u=SC n=ansible | localhost                  : ok=5    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:23:34,448 p=4728 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 00:23:35,356 p=4728 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 00:23:35,406 p=4728 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 00:23:35,703 p=4728 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 00:23:40,438 p=4728 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 00:23:40,439 p=4728 u=SC n=ansible | ok: [localhost]
+2026-07-01 00:23:40,489 p=4728 u=SC n=ansible | TASK [2PRecuperatorio : Rol: 2PRecuperatorio] ******************************************************************
+2026-07-01 00:23:40,578 p=4728 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2026-07-01 00:23:40,632 p=4728 u=SC n=ansible | TASK [2PRecuperatorio : Obtener hash del usuario local] ********************************************************
+2026-07-01 00:23:42,458 p=4728 u=SC n=ansible | changed: [localhost]
+2026-07-01 00:23:42,506 p=4728 u=SC n=ansible | TASK [2PRecuperatorio : Creacion Grupos] ***********************************************************************
+2026-07-01 00:23:44,257 p=4728 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 00:23:45,287 p=4728 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 00:23:45,337 p=4728 u=SC n=ansible | TASK [2PRecuperatorio : Alta Usuarios con clave del usuario local] *********************************************
+2026-07-01 00:23:47,649 p=4728 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 00:23:48,983 p=4728 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 00:23:48,999 p=4728 u=SC n=ansible | [WARNING]: 'append' is set, but no 'groups' are specified. Use 'groups' for appending new groups.This will
+change to an error in Ansible 2.14.
+
+2026-07-01 00:23:49,058 p=4728 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 00:23:49,060 p=4728 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:23:49,061 p=4728 u=SC n=ansible | localhost                  : ok=5    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:30:13,888 p=5013 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 00:30:14,743 p=5013 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 00:30:14,791 p=5013 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 00:30:15,077 p=5013 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 00:30:20,187 p=5013 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 00:30:20,188 p=5013 u=SC n=ansible | ok: [localhost]
+2026-07-01 00:30:20,239 p=5013 u=SC n=ansible | TASK [2PRecuperatorio : Rol: 2PRecuperatorio] ******************************************************************
+2026-07-01 00:30:20,346 p=5013 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2026-07-01 00:30:20,413 p=5013 u=SC n=ansible | TASK [2PRecuperatorio : Obtener hash del usuario local] ********************************************************
+2026-07-01 00:30:22,248 p=5013 u=SC n=ansible | changed: [localhost]
+2026-07-01 00:30:22,294 p=5013 u=SC n=ansible | TASK [2PRecuperatorio : Creacion Grupos] ***********************************************************************
+2026-07-01 00:30:24,066 p=5013 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 00:30:25,139 p=5013 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 00:30:25,236 p=5013 u=SC n=ansible | TASK [2PRecuperatorio : Alta Usuarios con clave del usuario local] *********************************************
+2026-07-01 00:30:27,612 p=5013 u=SC n=ansible | changed: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 00:30:29,037 p=5013 u=SC n=ansible | changed: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 00:30:29,046 p=5013 u=SC n=ansible | [WARNING]: 'append' is set, but no 'groups' are specified. Use 'groups' for appending new groups.This will
+change to an error in Ansible 2.14.
+
+2026-07-01 00:30:29,094 p=5013 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 00:30:29,095 p=5013 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:30:29,096 p=5013 u=SC n=ansible | localhost                  : ok=5    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:39:39,833 p=5314 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 00:39:40,696 p=5314 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 00:39:40,745 p=5314 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 00:39:41,047 p=5314 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 00:39:45,681 p=5314 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 00:39:45,683 p=5314 u=SC n=ansible | ok: [localhost]
+2026-07-01 00:39:45,737 p=5314 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 00:39:45,738 p=5314 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:39:45,740 p=5314 u=SC n=ansible | localhost                  : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:43:05,954 p=5409 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 00:43:06,869 p=5409 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 00:43:06,919 p=5409 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 00:43:07,217 p=5409 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 00:43:11,902 p=5409 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 00:43:11,905 p=5409 u=SC n=ansible | ok: [localhost]
+2026-07-01 00:43:11,987 p=5409 u=SC n=ansible | TASK [include_role : Crea_Carpetas_Cormano] ********************************************************************
+2026-07-01 00:43:12,138 p=5409 u=SC n=ansible | included: Crea_Carpetas_Cormano for localhost
+2026-07-01 00:43:12,187 p=5409 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 00:43:12,189 p=5409 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:43:12,190 p=5409 u=SC n=ansible | localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:44:34,434 p=5517 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 00:44:35,376 p=5517 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 00:44:35,427 p=5517 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 00:44:35,738 p=5517 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 00:44:41,570 p=5517 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 00:44:41,571 p=5517 u=SC n=ansible | ok: [localhost]
+2026-07-01 00:44:41,652 p=5517 u=SC n=ansible | TASK [Crea_Carpetas_Cormano : Crear directorios en /UTN/] ******************************************************
+2026-07-01 00:44:43,430 p=5517 u=SC n=ansible | failed: [localhost] (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'}) => {"ansible_loop_var": "item", "changed": false, "item": {"GROUPS": "GAlumnos", "USUARIO": "Alumno"}, "msg": "There was an issue creating /UTN as requested: [Errno 13] Permission denied: b'/UTN'", "path": "/UTN/Alumno"}
+2026-07-01 00:44:44,469 p=5517 u=SC n=ansible | failed: [localhost] (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'}) => {"ansible_loop_var": "item", "changed": false, "item": {"GROUPS": "GProfesores", "USUARIO": "Profesor"}, "msg": "There was an issue creating /UTN as requested: [Errno 13] Permission denied: b'/UTN'", "path": "/UTN/Profesor"}
+2026-07-01 00:44:44,482 p=5517 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 00:44:44,484 p=5517 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:44:44,488 p=5517 u=SC n=ansible | localhost                  : ok=1    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:46:45,960 p=5663 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 00:46:46,832 p=5663 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 00:46:46,881 p=5663 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 00:46:47,180 p=5663 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 00:46:52,054 p=5663 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 00:46:52,056 p=5663 u=SC n=ansible | ok: [localhost]
+2026-07-01 00:46:52,140 p=5663 u=SC n=ansible | TASK [Crea_Carpetas_Cormano : Crear directorios en /UTN/] ******************************************************
+2026-07-01 00:46:53,992 p=5663 u=SC n=ansible | changed: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 00:46:55,048 p=5663 u=SC n=ansible | changed: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 00:46:55,100 p=5663 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 00:46:55,102 p=5663 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:46:55,103 p=5663 u=SC n=ansible | localhost                  : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:58:46,833 p=5862 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 00:58:47,717 p=5862 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 00:58:47,769 p=5862 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 00:58:48,068 p=5862 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 00:58:52,837 p=5862 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 00:58:52,839 p=5862 u=SC n=ansible | ok: [localhost]
+2026-07-01 00:58:52,954 p=5862 u=SC n=ansible | TASK [include_role : Cambia_Propiedad_Cormano] *****************************************************************
+2026-07-01 00:58:53,099 p=5862 u=SC n=ansible | ERROR! We were unable to read either as JSON nor YAML, these are the errors we got from each:
+JSON: Expecting value: line 1 column 1 (char 0)
+
+Syntax Error while loading YAML.
+  found unexpected end of stream. while scanning a quoted scalar
+  in "<unicode string>", line 13, column 16
+found unexpected end of stream
+  in "<unicode string>", line 14, column 1
+
+The error appears to be in '/home/SC/UTN-FRA_SO_Examenes/202411/ansible/roles/Cambia_Propiedad_Cormano/tasks/main.yml': line 14, column 1, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+     group: "{{ item.GROUPS }}"
+   with_items: "{{ LIST_USUARIOS}}
+^ here
+We could be wrong, but this one looks like it might be an issue with
+missing quotes. Always quote template expression brackets when they
+start a value. For instance:
+
+    with_items:
+      - {{ foo }}
+
+Should be written as:
+
+    with_items:
+      - "{{ foo }}"
+
+2026-07-01 00:59:28,158 p=5959 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 00:59:29,030 p=5959 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 00:59:29,077 p=5959 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 00:59:29,364 p=5959 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 00:59:34,652 p=5959 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 00:59:34,653 p=5959 u=SC n=ansible | ok: [localhost]
+2026-07-01 00:59:34,809 p=5959 u=SC n=ansible | TASK [include_role : Cambia_Propiedad_Cormano] *****************************************************************
+2026-07-01 00:59:35,022 p=5959 u=SC n=ansible | included: Cambia_Propiedad_Cormano for localhost
+2026-07-01 00:59:35,091 p=5959 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 00:59:35,093 p=5959 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 00:59:35,096 p=5959 u=SC n=ansible | localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 01:00:18,809 p=6065 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 01:00:20,099 p=6065 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 01:00:20,169 p=6065 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 01:00:20,631 p=6065 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 01:00:27,662 p=6065 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 01:00:27,666 p=6065 u=SC n=ansible | ok: [localhost]
+2026-07-01 01:00:27,843 p=6065 u=SC n=ansible | TASK [Cambia_Propiedad_Cormano : Cambio permisos de las carpetas Alumno y Profesor] ****************************
+2026-07-01 01:00:30,637 p=6065 u=SC n=ansible | changed: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 01:00:32,101 p=6065 u=SC n=ansible | changed: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 01:00:32,211 p=6065 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 01:00:32,214 p=6065 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 01:00:32,216 p=6065 u=SC n=ansible | localhost                  : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 01:25:55,078 p=6261 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 01:25:56,536 p=6261 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 01:25:56,619 p=6261 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 01:25:57,038 p=6261 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 01:26:03,990 p=6261 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 01:26:03,994 p=6261 u=SC n=ansible | ok: [localhost]
+2026-07-01 01:26:04,238 p=6261 u=SC n=ansible | TASK [Sudoers_Cormano : Obtener grupo a agregar en sudoers] ****************************************************
+2026-07-01 01:26:04,377 p=6261 u=SC n=ansible | ok: [localhost]
+2026-07-01 01:26:04,465 p=6261 u=SC n=ansible | TASK [Sudoers_Cormano : Añadir grupo GProfesores a sudoers] ****************************************************
+2026-07-01 01:26:06,916 p=6261 u=SC n=ansible | fatal: [localhost]: FAILED! => {"changed": false, "msg": "value of state must be one of: absent, directory, file, hard, link, touch, got: present"}
+2026-07-01 01:26:06,927 p=6261 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 01:26:06,929 p=6261 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 01:26:06,933 p=6261 u=SC n=ansible | localhost                  : ok=2    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-07-01 01:29:00,146 p=6385 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 01:29:01,143 p=6385 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 01:29:01,202 p=6385 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 01:29:01,492 p=6385 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 01:29:06,463 p=6385 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 01:29:06,465 p=6385 u=SC n=ansible | ok: [localhost]
+2026-07-01 01:29:06,619 p=6385 u=SC n=ansible | TASK [Sudoers_Cormano : Obtener grupo a agregar en sudoers] ****************************************************
+2026-07-01 01:29:06,725 p=6385 u=SC n=ansible | ok: [localhost]
+2026-07-01 01:29:06,784 p=6385 u=SC n=ansible | TASK [Sudoers_Cormano : Añadir grupo GProfesores a sudoers] ****************************************************
+2026-07-01 01:29:08,622 p=6385 u=SC n=ansible | fatal: [localhost]: FAILED! => {"changed": false, "msg": "Unsupported parameters for (ansible.builtin.file) module: create, line, validate. Supported parameters include: _diff_peek, _original_basename, access_time, access_time_format, attributes, follow, force, group, mode, modification_time, modification_time_format, owner, path, recurse, selevel, serole, setype, seuser, src, state, unsafe_writes (attr, dest, name)."}
+2026-07-01 01:29:08,628 p=6385 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 01:29:08,629 p=6385 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 01:29:08,630 p=6385 u=SC n=ansible | localhost                  : ok=2    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-07-01 01:32:07,080 p=6514 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 01:32:08,068 p=6514 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 01:32:08,124 p=6514 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 01:32:08,420 p=6514 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 01:32:13,237 p=6514 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 01:32:13,239 p=6514 u=SC n=ansible | ok: [localhost]
+2026-07-01 01:32:13,379 p=6514 u=SC n=ansible | TASK [Sudoers_Cormano : Obtener grupo a agregar en sudoers] ****************************************************
+2026-07-01 01:32:13,488 p=6514 u=SC n=ansible | ok: [localhost]
+2026-07-01 01:32:13,545 p=6514 u=SC n=ansible | TASK [Sudoers_Cormano : Añadir grupo GProfesores a sudoers] ****************************************************
+2026-07-01 01:32:15,495 p=6514 u=SC n=ansible | changed: [localhost]
+2026-07-01 01:32:15,544 p=6514 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 01:32:15,545 p=6514 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 01:32:15,547 p=6514 u=SC n=ansible | localhost                  : ok=3    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 01:33:03,501 p=6667 u=SC n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-07-01 01:33:04,506 p=6667 u=SC n=ansible | PLAY [all] *****************************************************************************************************
+2026-07-01 01:33:04,562 p=6667 u=SC n=ansible | TASK [Gathering Facts] *****************************************************************************************
+2026-07-01 01:33:04,856 p=6667 u=SC n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nSC@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-07-01 01:33:09,584 p=6667 u=SC n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10,
+but future installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more
+information.
+
+2026-07-01 01:33:09,585 p=6667 u=SC n=ansible | ok: [localhost]
+2026-07-01 01:33:09,632 p=6667 u=SC n=ansible | TASK [Creacion de usuarios] ************************************************************************************
+2026-07-01 01:33:09,716 p=6667 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Creacion de los usuarios Alumno y Profesor"
+}
+2026-07-01 01:33:09,763 p=6667 u=SC n=ansible | TASK [2PRecuperatorio : Rol: 2PRecuperatorio] ******************************************************************
+2026-07-01 01:33:09,844 p=6667 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2026-07-01 01:33:09,891 p=6667 u=SC n=ansible | TASK [2PRecuperatorio : Obtener hash del usuario local] ********************************************************
+2026-07-01 01:33:11,778 p=6667 u=SC n=ansible | changed: [localhost]
+2026-07-01 01:33:11,827 p=6667 u=SC n=ansible | TASK [2PRecuperatorio : Creacion Grupos] ***********************************************************************
+2026-07-01 01:33:13,666 p=6667 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 01:33:14,769 p=6667 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 01:33:14,831 p=6667 u=SC n=ansible | TASK [2PRecuperatorio : Alta Usuarios con clave del usuario local] *********************************************
+2026-07-01 01:33:17,067 p=6667 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 01:33:18,429 p=6667 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 01:33:18,440 p=6667 u=SC n=ansible | [WARNING]: 'append' is set, but no 'groups' are specified. Use 'groups' for appending new groups.This will
+change to an error in Ansible 2.14.
+
+2026-07-01 01:33:18,524 p=6667 u=SC n=ansible | TASK [Creacion de carpetas] ************************************************************************************
+2026-07-01 01:33:18,625 p=6667 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Creacion de las carpetas UTN/Alumno y UTN/Profesor"
+}
+2026-07-01 01:33:18,677 p=6667 u=SC n=ansible | TASK [Crea_Carpetas_Cormano : Crear directorios en /UTN/] ******************************************************
+2026-07-01 01:33:20,564 p=6667 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 01:33:21,670 p=6667 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 01:33:21,758 p=6667 u=SC n=ansible | TASK [Cambio permisos] *****************************************************************************************
+2026-07-01 01:33:21,877 p=6667 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Cambio de permisos para asignar a su usario correspondiente en las carpetas creadas"
+}
+2026-07-01 01:33:21,928 p=6667 u=SC n=ansible | TASK [Cambia_Propiedad_Cormano : Cambio permisos de las carpetas Alumno y Profesor] ****************************
+2026-07-01 01:33:23,173 p=6667 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Alumno', 'GROUPS': 'GAlumnos'})
+2026-07-01 01:33:24,307 p=6667 u=SC n=ansible | ok: [localhost] => (item={'USUARIO': 'Profesor', 'GROUPS': 'GProfesores'})
+2026-07-01 01:33:24,405 p=6667 u=SC n=ansible | TASK [Agregar a Sudoers] ***************************************************************************************
+2026-07-01 01:33:24,492 p=6667 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Se agrega al grupo Gprofesores para que pueda ejecutar sudo sin clave"
+}
+2026-07-01 01:33:24,549 p=6667 u=SC n=ansible | TASK [Sudoers_Cormano : Obtener grupo a agregar en sudoers] ****************************************************
+2026-07-01 01:33:24,669 p=6667 u=SC n=ansible | ok: [localhost]
+2026-07-01 01:33:24,731 p=6667 u=SC n=ansible | TASK [Sudoers_Cormano : Añadir grupo GProfesores a sudoers] ****************************************************
+2026-07-01 01:33:27,163 p=6667 u=SC n=ansible | ok: [localhost]
+2026-07-01 01:33:27,250 p=6667 u=SC n=ansible | TASK [Otra tarea] **********************************************************************************************
+2026-07-01 01:33:27,333 p=6667 u=SC n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-07-01 01:33:27,340 p=6667 u=SC n=ansible | PLAY RECAP *****************************************************************************************************
+2026-07-01 01:33:27,342 p=6667 u=SC n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-07-01 01:33:27,343 p=6667 u=SC n=ansible | localhost                  : ok=14   changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   

@@ -1,0 +1,12 @@
+---
+# tasks file for Crea_Carpetas_Cormano
+
+
+ - name: "Crear directorios en /UTN/"
+   become: yes
+   file:
+     path: "/UTN/{{ item.USUARIO }}"
+     state: directory
+     mode: '0755'
+     recurse: yes
+   with_items: "{{ LIST_USUARIOS }}"

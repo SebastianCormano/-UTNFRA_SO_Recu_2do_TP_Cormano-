@@ -1,0 +1,7 @@
+---
+
+Var_grupo: "var grupo Produccion"
+
+LIST_USUARIOS:
+  - { USUARIO: "Alumno", GROUPS: "GAlumnos"}
+  - { USUARIO: "Profesor", GROUPS: "GProfesores"}

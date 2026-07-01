@@ -1,0 +1,45 @@
+---
+- hosts: all
+
+  tasks:
+    - name: "Creacion de usuarios"
+      ansible.builtin.debug:
+        msg: "Creacion de los usuarios Alumno y Profesor"
+    - import_role:
+        name: 2PRecuperatorio
+      tags:
+        - 2PRecuperatorio
+
+
+
+    - name: "Creacion de carpetas"
+      ansible.builtin.debug:
+        msg: "Creacion de las carpetas UTN/Alumno y UTN/Profesor"
+    - import_role:
+        name: Crea_Carpetas_Cormano
+      tags:
+        - Crea_Carpetas_Cormano
+
+
+    - name: "Cambio permisos"
+      ansible.builtin.debug:
+        msg: "Cambio de permisos para asignar a su usario correspondiente en las carpetas creadas"
+    - import_role:
+        name: Cambia_Propiedad_Cormano
+      tags:
+        - Cambia_Propiedad_Cormano
+
+
+    - name: "Agregar a Sudoers"
+      ansible.builtin.debug:
+        msg: "Se agrega al grupo Gprofesores para que pueda ejecutar sudo sin clave"
+    - import_role:
+        name: Sudoers_Cormano
+      tags:
+        - Sudoers_Cormano
+
+
+    - name: "Otra tarea"
+      debug:
+        msg: "Despues de la ejecucion del rol"
+

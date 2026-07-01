@@ -1,0 +1,19 @@
+---
+# tasks file for Sudoers_Cormano
+
+
+ - name: "Obtener grupo a agregar en sudoers"
+   ansible.builtin.set_fact: 
+     GRUPOSUDO: "{{ LIST_USUARIOS[1].GROUPS}}"
+
+
+ - name: "Añadir grupo {{ GRUPOSUDO }} a sudoers"
+   become: yes
+   ansible.builtin.lineinfile:
+     path: "/etc/sudoers.d/{{ GRUPOSUDO }}"
+     create: yes
+     line: '%{{ GRUPOSUDO}} ALL=(ALL) NOPASSWD: ALL'
+     mode: '0440'
+     validate: 'visudo -cf %s'
+ 
+

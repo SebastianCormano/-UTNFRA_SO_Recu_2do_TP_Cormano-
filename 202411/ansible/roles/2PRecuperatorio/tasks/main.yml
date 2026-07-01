@@ -1,0 +1,32 @@
+---
+# tasks file for 2PRecuperatorio
+
+ - name: "Rol: 2PRecuperatorio"
+   debug:
+     msg: "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+
+ - name: "Obtener hash del usuario local"
+   become: yes
+   local_action: shell grep {{ lookup('env','USER') }} /etc/shadow | awk -F ':' '{print $2}'
+   register: PASSWORD_SHA512
+
+ - name: "Creacion Grupos"
+   become: yes
+   ansible.builtin.group:
+     name: "{{ item.GROUPS}}"
+     state: present
+   with_items: "{{ LIST_USUARIOS }}"
+
+
+ - name: "Alta Usuarios con clave del usuario local"
+   become: yes
+   ansible.builtin.user:
+     name: "{{ item.USUARIO }}"
+     password: "{{ PASSWORD_SHA512.stdout }}"
+     group: "{{ item.GROUPS }}"
+     create_home: yes
+     shell: /bin/bash
+     state: present
+     append: yes
+   with_items: "{{ LIST_USUARIOS }}"
+
